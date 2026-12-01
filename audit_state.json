@@ -1,23 +1,12 @@
 {
- "last_run": "2026-12-01T14:07:41.429586+08:00",
- "last_deep": true,
- "deep_reason": "random=0.095<0.34",
+ "last_run": "2026-12-01T20:14:13.786830+08:00",
+ "last_deep": false,
+ "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
- "passes": 10,
- "findings": [
-  {
-   "code": "DOMAIN_OWNERSHIP_INFO",
-   "level": "INFO",
-   "count": 1
-  },
-  {
-   "code": "GAP_UNDER_8",
-   "level": "INFO",
-   "count": 43
-  }
- ],
- "sent_id_digest": "89735293b9e02de79f631b23180528b4ffd171200dfe49d203aa0e5c5d596f36",
+ "passes": 9,
+ "findings": [],
+ "sent_id_digest": "d46282f894a56225e78cc3d553f1aa9e98eb760a38dba7afdb28fd9cc2be1429",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -417,12 +406,14 @@
   "sv0663": "admin@angkasaaquarium.com",
   "sv0664": "info@alwtania.com",
   "sv0665": "info@animalia.mu",
-  "sv0667": "info@animalone.com"
+  "sv0667": "info@animalone.com",
+  "sv0669": "info@aqua-united.de",
+  "sv0684": "sales@aquariumexperts.co.uk"
  },
  "blob_sizes": {
-  "domains.b64": 237619,
-  "pool.b64": 114837,
-  "mined.b64": 107333,
+  "domains.b64": 233743,
+  "pool.b64": 117099,
+  "mined.b64": 111242,
   "discover.b64": 33
  },
  "alerted": {}
