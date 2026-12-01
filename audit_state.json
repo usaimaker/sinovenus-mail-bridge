@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-01T20:14:49.450626+08:00",
+ "last_run": "2026-12-02T05:02:40.851318+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.299<0.34",
  "entries": 683,
  "chunks": 3,
  "passes": 10,
@@ -14,10 +14,10 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 43
+   "count": 40
   }
  ],
- "sent_id_digest": "d46282f894a56225e78cc3d553f1aa9e98eb760a38dba7afdb28fd9cc2be1429",
+ "sent_id_digest": "8881b9cc9fa8fe7acb33a706072cecb32d1dcb98102c1579238330fbfb1bf862",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -419,7 +419,29 @@
   "sv0665": "info@animalia.mu",
   "sv0667": "info@animalone.com",
   "sv0669": "info@aqua-united.de",
-  "sv0684": "sales@aquariumexperts.co.uk"
+  "sv0684": "sales@aquariumexperts.co.uk",
+  "sv0372": "info@gastronomeanimal.com",
+  "sv0373": "info@naturalpet.ca",
+  "sv0374": "kanepet@kanevet.com",
+  "sv0670": "contact@aquabiotech.com",
+  "sv0671": "sales@aquaceylon.com",
+  "sv0375": "sales@reefwholesale.com",
+  "sv0376": "lucas.pereira@conquerstrading.com",
+  "sv0377": "servicioalcliente@insmevet.com",
+  "sv0378": "servicioalcliente@jaramillopets.com",
+  "sv0379": "mservice@wddc.com",
+  "sv0380": "ventas@acuarioeldorado.com",
+  "sv0672": "info@aquafishvn.com",
+  "sv0381": "importaciones@vetfarm.ec",
+  "sv0382": "info@disprovef.com",
+  "sv0383": "info@veterino.ec",
+  "sv0384": "info@universoimport.com",
+  "sv0386": "gerencia@nematt.pe",
+  "sv0387": "contacto@imgevetsa.com",
+  "sv0388": "ebusiness@centralpet.com",
+  "sv0389": "admin@coloradoaquariumwholesale.com",
+  "sv0390": "charlie@aqualife-ep.com",
+  "sv0391": "info@azgardens.com"
  },
  "blob_sizes": {
   "domains.b64": 233743,
