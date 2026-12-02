@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-02T21:19:16.818125+08:00",
+ "last_run": "2026-12-03T02:33:30.563856+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.164<0.34",
  "entries": 683,
  "chunks": 3,
  "passes": 10,
@@ -14,10 +14,10 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 40
+   "count": 30
   }
  ],
- "sent_id_digest": "ca15bf2f8c5665ee7b2bf375566ef33c1597264f50fc3c431c1dc009cae958d3",
+ "sent_id_digest": "072a910874c1ffafc941b67636d8d0c745b468c5e5a0fbfc12a3688ea32df983",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -442,12 +442,31 @@
   "sv0389": "admin@coloradoaquariumwholesale.com",
   "sv0390": "charlie@aqualife-ep.com",
   "sv0391": "info@azgardens.com",
-  "sv0685": "sales@aquariumsupplydistribution.com"
+  "sv0685": "sales@aquariumsupplydistribution.com",
+  "sv0392": "info@yanyunis.com",
+  "sv0393": "infolatin@latinhg.com",
+  "sv0394": "vaclaujo@vaclaujo.com",
+  "sv0395": "ventas@suplidoraroyal.com",
+  "sv0396": "agronegocios@agn.com.sv",
+  "sv0398": "info@profarmin.com",
+  "sv0399": "info@losheroes.com.sv",
+  "sv0400": "ventas@huvegam.com",
+  "sv0401": "info@agrozona.com.gt",
+  "sv0402": "greg@fishmartinc.com",
+  "sv0403": "ventas@genetica.com.gt",
+  "sv0404": "info@qualitymarineusa.com",
+  "sv0405": "gcastro@superagrohonduras.com",
+  "sv0406": "sandy@segrestfarms.com",
+  "sv0407": "servicioalcliente@fincagroni.com",
+  "sv0408": "sales@coralvue.com",
+  "sv0409": "support@mightychewz.com",
+  "sv0410": "tjanke@nelsonwholesale.com",
+  "sv0411": "sales@vascaaquariumsupply.com"
  },
  "blob_sizes": {
-  "domains.b64": 233743,
-  "pool.b64": 117099,
-  "mined.b64": 111242,
+  "domains.b64": 230069,
+  "pool.b64": 119366,
+  "mined.b64": 114930,
   "discover.b64": 33
  },
  "alerted": {}
