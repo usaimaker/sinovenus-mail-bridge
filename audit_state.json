@@ -1,23 +1,12 @@
 {
- "last_run": "2026-12-02T18:49:22.845524+08:00",
- "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "last_run": "2026-12-02T21:18:19.618481+08:00",
+ "last_deep": false,
+ "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
- "passes": 10,
- "findings": [
-  {
-   "code": "DOMAIN_OWNERSHIP_INFO",
-   "level": "INFO",
-   "count": 1
-  },
-  {
-   "code": "GAP_UNDER_8",
-   "level": "INFO",
-   "count": 40
-  }
- ],
- "sent_id_digest": "8881b9cc9fa8fe7acb33a706072cecb32d1dcb98102c1579238330fbfb1bf862",
+ "passes": 9,
+ "findings": [],
+ "sent_id_digest": "ca15bf2f8c5665ee7b2bf375566ef33c1597264f50fc3c431c1dc009cae958d3",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -441,7 +430,8 @@
   "sv0388": "ebusiness@centralpet.com",
   "sv0389": "admin@coloradoaquariumwholesale.com",
   "sv0390": "charlie@aqualife-ep.com",
-  "sv0391": "info@azgardens.com"
+  "sv0391": "info@azgardens.com",
+  "sv0685": "sales@aquariumsupplydistribution.com"
  },
  "blob_sizes": {
   "domains.b64": 233743,
