@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-03T10:14:54.453538+08:00",
+ "last_run": "2026-12-03T17:30:51.806916+08:00",
  "last_deep": false,
  "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
  "findings": [],
- "sent_id_digest": "13fc65a6ea06022c412fda6f20168b2a49ecb54b8f0be9846dc8859ecb05460e",
+ "sent_id_digest": "0467a0eacd3410a727eaf64ced14e392dd82acd759c74d5ef3434854db988eea",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -453,7 +453,12 @@
   "sv0411": "sales@vascaaquariumsupply.com",
   "sv0412": "admin@galleryaquatica.com.au",
   "sv0413": "id1@petsun.jp",
-  "sv0414": "contact@reptilerealm.com.au"
+  "sv0414": "contact@reptilerealm.com.au",
+  "sv0415": "info@whitecranegroup.com",
+  "sv0416": "huynh@5elements.vn",
+  "sv0417": "info.alwaha@al-hachem.com.iq",
+  "sv0418": "fioraaquatic@fiora.qa",
+  "sv0419": "info@elufeed.com"
  },
  "blob_sizes": {
   "domains.b64": 230069,
