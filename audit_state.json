@@ -1,23 +1,12 @@
 {
- "last_run": "2026-12-04T06:22:34.040611+08:00",
- "last_deep": true,
- "deep_reason": "random=0.014<0.34",
+ "last_run": "2026-12-04T12:18:44.802459+08:00",
+ "last_deep": false,
+ "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
- "passes": 10,
- "findings": [
-  {
-   "code": "DOMAIN_OWNERSHIP_INFO",
-   "level": "INFO",
-   "count": 1
-  },
-  {
-   "code": "GAP_UNDER_8",
-   "level": "INFO",
-   "count": 30
-  }
- ],
- "sent_id_digest": "e58a652f05901ed4f7e19a31f81db9598353cf56f0f22199e57dcd6dffd92a44",
+ "passes": 9,
+ "findings": [],
+ "sent_id_digest": "3f17c2427549c89e0491867e5aa694266b5a43e33dce67ec71f16ce9a24444e5",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -480,7 +469,8 @@
   "sv0686": "sales@aquasafra.net",
   "sv0428": "info@entomofarms.com",
   "sv0429": "info@tugeko.com",
-  "sv0431": "asisales@animalsupplyintl.com"
+  "sv0431": "asisales@animalsupplyintl.com",
+  "sv0432": "mainland@singnet.com.sg"
  },
  "blob_sizes": {
   "domains.b64": 226462,
