@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-04T19:44:30.045052+08:00",
+ "last_run": "2026-12-05T00:28:53.942695+08:00",
  "last_deep": false,
  "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
  "findings": [],
- "sent_id_digest": "37e07dec928c9402ce8180b9346f0fb0e04779c476b226141531733370abe8c1",
+ "sent_id_digest": "f0b51f25d65d4cc0b7ba4aa16e33a78d3ddabcd9dd41cbd62a63d30c450b7c21",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -482,7 +482,10 @@
   "sv0440": "info@delphin-amazonia.ch",
   "sv0441": "aquazoo@aquazoo.es",
   "sv0442": "tropizoo@tropizoo.com",
-  "sv0443": "info@anivite.pt"
+  "sv0443": "info@anivite.pt",
+  "sv0444": "info@grupobios.co",
+  "sv0445": "comercial@seaboard-la.com",
+  "sv0446": "informacion@quimerco.com"
  },
  "blob_sizes": {
   "domains.b64": 226462,
