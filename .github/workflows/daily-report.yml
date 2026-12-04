@@ -1,0 +1,38 @@
+name: daily-report
+
+on:
+  schedule:
+    # BJT 08:35 / 20:35 = UTC 00:35 / 12:35 (off-peak, avoids cron bunching)
+    - cron: '35 0 * * *'
+    - cron: '35 12 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'dry_run=1 -> print only, no email'
+        required: false
+        default: '0'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build & email read-only health digest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python -u auto_report.py
