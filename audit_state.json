@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-05T19:58:17.869459+08:00",
+ "last_run": "2026-12-06T00:39:14.139728+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.186<0.34",
  "entries": 683,
  "chunks": 3,
  "passes": 10,
