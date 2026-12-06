@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-06T06:30:08.942132+08:00",
+ "last_run": "2026-12-06T12:19:02.432736+08:00",
  "last_deep": false,
  "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 683,
@@ -493,9 +493,9 @@
   "sv0451": "urvet@diamondpet.com.mx"
  },
  "blob_sizes": {
-  "domains.b64": 222952,
-  "pool.b64": 124408,
-  "mined.b64": 122271,
+  "domains.b64": 219224,
+  "pool.b64": 125464,
+  "mined.b64": 126035,
   "discover.b64": 34
  },
  "alerted": {}
