@@ -1,11 +1,22 @@
 {
- "last_run": "2026-12-06T12:19:02.432736+08:00",
- "last_deep": false,
- "deep_reason": "escalated: quick findings=0 / recent_failure=False",
+ "last_run": "2026-12-06T19:56:03.242272+08:00",
+ "last_deep": true,
+ "deep_reason": "random=0.108<0.34",
  "entries": 683,
  "chunks": 3,
- "passes": 9,
- "findings": [],
+ "passes": 10,
+ "findings": [
+  {
+   "code": "DOMAIN_OWNERSHIP_INFO",
+   "level": "INFO",
+   "count": 1
+  },
+  {
+   "code": "GAP_UNDER_8",
+   "level": "INFO",
+   "count": 28
+  }
+ ],
  "sent_id_digest": "90c2f106d76332b9f19e263f6935dffa534f86bf8665b19fbc941af2aeaea56f",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
