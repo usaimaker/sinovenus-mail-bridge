@@ -1,10 +1,10 @@
 {
- "last_run": "2026-12-06T19:56:03.242272+08:00",
+ "last_run": "2026-12-07T00:40:38.381956+08:00",
  "last_deep": true,
- "deep_reason": "random=0.108<0.34",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
- "passes": 10,
+ "passes": 9,
  "findings": [
   {
    "code": "DOMAIN_OWNERSHIP_INFO",
@@ -15,6 +15,11 @@
    "code": "GAP_UNDER_8",
    "level": "INFO",
    "count": 28
+  },
+  {
+   "code": "RUNWAY_LOW",
+   "level": "RISK",
+   "count": 1
   }
  ],
  "sent_id_digest": "90c2f106d76332b9f19e263f6935dffa534f86bf8665b19fbc941af2aeaea56f",
@@ -509,5 +514,7 @@
   "mined.b64": 126035,
   "discover.b64": 34
  },
- "alerted": {}
+ "alerted": {
+  "RUNWAY_LOW": "2026-12-07"
+ }
 }
