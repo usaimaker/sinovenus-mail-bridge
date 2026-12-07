@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-07T12:35:42.437908+08:00",
+ "last_run": "2026-12-07T21:24:12.971094+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
@@ -14,7 +14,7 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 28
+   "count": 23
   },
   {
    "code": "RUNWAY_LOW",
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "90c2f106d76332b9f19e263f6935dffa534f86bf8665b19fbc941af2aeaea56f",
+ "sent_id_digest": "72e061ca67af2d2567d3e4edb28c0ed1ef2211b63453915de33c68720c0a35f8",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -506,7 +506,26 @@
   "sv0448": "nickb@redriv.com",
   "sv0449": "grupopm@grupopm.com",
   "sv0450": "ventas@petfoods.com.mx",
-  "sv0451": "urvet@diamondpet.com.mx"
+  "sv0451": "urvet@diamondpet.com.mx",
+  "sv0452": "b.mbabazende@kiphagro.com",
+  "sv0453": "info@kudakuda.it",
+  "sv0454": "info@dajana.cz",
+  "sv0455": "info@aquaforest.eu",
+  "sv0456": "reptofood@reptofood.com",
+  "sv0457": "info.nl@ppfeurope.com",
+  "sv0458": "swannie@koipetco.co.za",
+  "sv0459": "info@dierenhandelvdvliet.co.uk",
+  "sv0460": "contact@coralfarm.ro",
+  "sv0461": "ekonomi@dogman.se",
+  "sv0462": "info@aquariatech.com",
+  "sv0463": "info@tecnoaquarium.com",
+  "sv0464": "office@discus-store.com",
+  "sv0465": "info@qualitydiscus.be",
+  "sv0466": "info@jpaulusetfils.com",
+  "sv0467": "info@dierengroothandel.com",
+  "sv0468": "info@reptilia24.com",
+  "sv0469": "info@bugs-world.com",
+  "sv0470": "info@acquadistribuidora.com.br"
  },
  "blob_sizes": {
   "domains.b64": 215480,
