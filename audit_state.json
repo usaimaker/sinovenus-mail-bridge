@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-08T09:54:38.731099+08:00",
+ "last_run": "2026-12-08T12:39:34.906514+08:00",
  "last_deep": true,
- "deep_reason": "random=0.059<0.34",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "7ad342d1e149593502a32858bc4a74298d3384303922874293efcc8590e942eb",
+ "sent_id_digest": "a1d6de9d70bed4619217c912dff31337bc4dc3f577d3938efb9299c8cde0aa38",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -527,7 +527,8 @@
   "sv0469": "info@bugs-world.com",
   "sv0470": "info@acquadistribuidora.com.br",
   "sv0471": "p.lamontagne@cgreptiles.com",
-  "sv0472": "mail@ciaociao-net.jp"
+  "sv0472": "mail@ciaociao-net.jp",
+  "sv0473": "marvin@javapet.com"
  },
  "blob_sizes": {
   "domains.b64": 215480,
