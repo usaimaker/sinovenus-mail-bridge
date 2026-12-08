@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-08T12:43:14.680402+08:00",
+ "last_run": "2026-12-08T16:34:27.556119+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.133<0.34",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
@@ -14,7 +14,7 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 23
+   "count": 18
   },
   {
    "code": "RUNWAY_LOW",
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "a1d6de9d70bed4619217c912dff31337bc4dc3f577d3938efb9299c8cde0aa38",
+ "sent_id_digest": "68ab21a48e3951a1262c74168fa07401bef3a7e78c2f2fd43c5945957ae3883c",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -528,13 +528,24 @@
   "sv0470": "info@acquadistribuidora.com.br",
   "sv0471": "p.lamontagne@cgreptiles.com",
   "sv0472": "mail@ciaociao-net.jp",
-  "sv0473": "marvin@javapet.com"
+  "sv0473": "marvin@javapet.com",
+  "sv0474": "davron@bpk.ae",
+  "sv0475": "muzicek@terasvet.cz",
+  "sv0476": "info@aquariumcreations.gr",
+  "sv0477": "info@discusfood.cz",
+  "sv0478": "lars@aquawildlife.com",
+  "sv0479": "info@aquatics.fi",
+  "sv0480": "info@monisskildpadder.dk",
+  "sv0481": "commercial@la-boutique-des-animaux.fr",
+  "sv0482": "info@q8aquamarine.com",
+  "sv0483": "info@specialturtles.com",
+  "sv0484": "aghamri@redseaaquariums.com"
  },
  "blob_sizes": {
-  "domains.b64": 215480,
-  "pool.b64": 126156,
-  "mined.b64": 129779,
-  "discover.b64": 34
+  "domains.b64": 211752,
+  "pool.b64": 127910,
+  "mined.b64": 133507,
+  "discover.b64": 35
  },
  "alerted": {
   "RUNWAY_LOW": "2026-12-08"
