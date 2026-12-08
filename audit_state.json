@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-08T16:34:27.556119+08:00",
+ "last_run": "2026-12-08T22:26:45.564468+08:00",
  "last_deep": true,
- "deep_reason": "random=0.133<0.34",
+ "deep_reason": "random=0.167<0.34",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
@@ -14,7 +14,7 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 18
+   "count": 16
   },
   {
    "code": "RUNWAY_LOW",
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "68ab21a48e3951a1262c74168fa07401bef3a7e78c2f2fd43c5945957ae3883c",
+ "sent_id_digest": "18b8f6438afed32f5b6872da5e17145ed7c3daaf9782e9acefe7eca83eb87b14",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -539,7 +539,14 @@
   "sv0481": "commercial@la-boutique-des-animaux.fr",
   "sv0482": "info@q8aquamarine.com",
   "sv0483": "info@specialturtles.com",
-  "sv0484": "aghamri@redseaaquariums.com"
+  "sv0484": "aghamri@redseaaquariums.com",
+  "sv0485": "info@kayapet.com.tr",
+  "sv0486": "info@zoocenter.si",
+  "sv0487": "info@aquariumtech.net",
+  "sv0488": "info@sevilladiscus.com",
+  "sv0489": "info@rebie.de",
+  "sv0490": "info@aqua-trade.ch",
+  "sv0491": "posta@hynek-darbujan.cz"
  },
  "blob_sizes": {
   "domains.b64": 211752,
