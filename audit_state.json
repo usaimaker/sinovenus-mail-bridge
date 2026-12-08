@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-08T05:06:18.382093+08:00",
+ "last_run": "2026-12-08T09:54:38.731099+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.059<0.34",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "ca44703f0606ed14045890c67c7773663a0e84dc254178d480f8680b4e48e028",
+ "sent_id_digest": "7ad342d1e149593502a32858bc4a74298d3384303922874293efcc8590e942eb",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -526,7 +526,8 @@
   "sv0468": "info@reptilia24.com",
   "sv0469": "info@bugs-world.com",
   "sv0470": "info@acquadistribuidora.com.br",
-  "sv0471": "p.lamontagne@cgreptiles.com"
+  "sv0471": "p.lamontagne@cgreptiles.com",
+  "sv0472": "mail@ciaociao-net.jp"
  },
  "blob_sizes": {
   "domains.b64": 215480,
