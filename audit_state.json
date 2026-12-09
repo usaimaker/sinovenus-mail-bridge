@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09T07:29:24.170868+08:00",
+ "last_run": "2026-12-09T09:30:45.890637+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "18b8f6438afed32f5b6872da5e17145ed7c3daaf9782e9acefe7eca83eb87b14",
+ "sent_id_digest": "a5ef8d8532208596995e7846bc7f63f94f8856bf054b75250e701b5cfa1276d7",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -546,7 +546,8 @@
   "sv0488": "info@sevilladiscus.com",
   "sv0489": "info@rebie.de",
   "sv0490": "info@aqua-trade.ch",
-  "sv0491": "posta@hynek-darbujan.cz"
+  "sv0491": "posta@hynek-darbujan.cz",
+  "sv0492": "szesuninfo@dazs.com.hk"
  },
  "blob_sizes": {
   "domains.b64": 211752,
