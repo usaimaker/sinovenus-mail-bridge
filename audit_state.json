@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09T09:30:45.890637+08:00",
+ "last_run": "2026-12-09T15:57:34.357260+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "a5ef8d8532208596995e7846bc7f63f94f8856bf054b75250e701b5cfa1276d7",
+ "sent_id_digest": "975dbc016365015c05ecf64e3b611e5357524980d95c94cbccd8ebdb59840efe",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -547,12 +547,18 @@
   "sv0489": "info@rebie.de",
   "sv0490": "info@aqua-trade.ch",
   "sv0491": "posta@hynek-darbujan.cz",
-  "sv0492": "szesuninfo@dazs.com.hk"
+  "sv0492": "szesuninfo@dazs.com.hk",
+  "sv0493": "cskh@ez-aqua.com",
+  "sv0494": "info@souqalghazil.com",
+  "sv0495": "info@petsqtr.com",
+  "sv0496": "marketing@aquapet.or.ke",
+  "sv0497": "info@seramoni.com",
+  "sv0498": "info@anadolupet.com.tr"
  },
  "blob_sizes": {
-  "domains.b64": 211752,
-  "pool.b64": 127910,
-  "mined.b64": 133507,
+  "domains.b64": 208044,
+  "pool.b64": 129402,
+  "mined.b64": 137215,
   "discover.b64": 35
  },
  "alerted": {
