@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-10T00:43:43.768970+08:00",
+ "last_run": "2026-12-10T06:47:31.565291+08:00",
  "last_deep": true,
- "deep_reason": "random=0.272<0.34",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "5cc4960d726987f38bae452f50d9eb794eec3c38c49112e3f3bf3156e10bd467",
+ "sent_id_digest": "e411e62bbfe44573ecee9a652307179e8a306a44901e3af7be25eb163ced01bf",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -566,7 +566,8 @@
   "sv0510": "info@vivacuario.com",
   "sv0511": "comercial@acuariummates.com",
   "sv0688": "info@aquaticatropicals.com",
-  "sv0689": "info@aquaticarts.com"
+  "sv0689": "info@aquaticarts.com",
+  "sv0512": "enquiries@nijimi.com.au"
  },
  "blob_sizes": {
   "domains.b64": 208044,
