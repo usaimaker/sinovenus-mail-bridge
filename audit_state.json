@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-10T11:00:04.956879+08:00",
+ "last_run": "2026-12-10T13:56:23.156316+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
  "chunks": 3,
  "passes": 9,
@@ -14,7 +14,7 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 13
+   "count": 12
   },
   {
    "code": "RUNWAY_LOW",
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "d4a84f1568626f9ee6a56b3c54b480ae7649e579f889469b5be6b9e6541d22eb",
+ "sent_id_digest": "f34808bfa5fbc6a9b3bafc5fc9df277cda6f95d89f5f3998cd228f3734a7fb4c",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -568,7 +568,10 @@
   "sv0688": "info@aquaticatropicals.com",
   "sv0689": "info@aquaticarts.com",
   "sv0512": "enquiries@nijimi.com.au",
-  "sv0513": "vinhthinhbio@vnn.vn"
+  "sv0513": "vinhthinhbio@vnn.vn",
+  "sv0515": "info@omanaquarium.om",
+  "sv0516": "info@eurogulfgroup.com",
+  "sv0517": "info@artat.com.sa"
  },
  "blob_sizes": {
   "domains.b64": 208044,
