@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11T15:47:05.426638+08:00",
+ "last_run": "2026-12-11T20:19:46.962270+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "9d1b18000b571d88845758c3bf0e5c30619b416fc4a67bdb3763c89c4371360b",
+ "sent_id_digest": "147f2f2b4a218b64bb5d9ea0fe49808887167bbbbdf4423dfa2493646b048bd5",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -599,13 +599,17 @@
   "sv0540": "info@continentzoo.ru",
   "sv0541": "info@diskuszuechter.ch",
   "sv0542": "info@aquarium-bach.at",
-  "sv0543": "office@vogelfarm.at"
+  "sv0543": "office@vogelfarm.at",
+  "sv0544": "post@zoologen.no",
+  "sv0545": "obchod@nutrin.cz",
+  "sv0547": "info@hoch-rep.com",
+  "sv0548": "burykina.nata@artemia-koral.com"
  },
  "blob_sizes": {
-  "domains.b64": 204406,
-  "pool.b64": 131483,
-  "mined.b64": 140853,
-  "discover.b64": 35
+  "domains.b64": 200707,
+  "pool.b64": 133079,
+  "mined.b64": 144639,
+  "discover.b64": 31
  },
  "alerted": {
   "RUNWAY_LOW": "2026-12-11"
