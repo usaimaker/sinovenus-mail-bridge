@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13T14:04:22.440441+08:00",
+ "last_run": "2026-12-13T18:19:19.675852+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 683,
@@ -609,9 +609,9 @@
   "sv0551": "veterinary@hmark.cl"
  },
  "blob_sizes": {
-  "domains.b64": 196884,
-  "pool.b64": 135418,
-  "mined.b64": 148462,
+  "domains.b64": 192657,
+  "pool.b64": 137455,
+  "mined.b64": 152689,
   "discover.b64": 33
  },
  "alerted": {
