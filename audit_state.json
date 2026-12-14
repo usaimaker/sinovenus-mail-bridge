@@ -1,8 +1,8 @@
 {
- "last_run": "2026-12-14T13:54:15.109744+08:00",
+ "last_run": "2026-12-14T19:00:43.700769+08:00",
  "last_deep": true,
- "deep_reason": "random=0.252<0.34",
- "entries": 683,
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "entries": 983,
  "chunks": 3,
  "passes": 9,
  "findings": [
@@ -17,12 +17,12 @@
    "count": 7
   },
   {
-   "code": "RUNWAY_LOW",
+   "code": "PLAN_SHORT",
    "level": "RISK",
    "count": 1
   }
  ],
- "sent_id_digest": "0b97a72682181ed81aad79e9613b21dcc305b1858ba2455528ae242c1545bc48",
+ "sent_id_digest": "73412e26e66bf96c82bed7e48d0bf6b700bb4e8fe3ff133d6ab571e856480b90",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -611,15 +611,27 @@
   "sv0553": "order@petstore.ae",
   "sv0554": "info@coralreef.bh",
   "sv0555": "management@alkhoraifvet.com",
-  "sv0556": "birds-land@nets.com.jo"
+  "sv0556": "birds-land@nets.com.jo",
+  "sv0557": "info@petbarnkw.com",
+  "sv0558": "info@pawshboutique.com",
+  "sv0694": "info@aquatop-aachen.de",
+  "sv0559": "info@shamimpetzone.com",
+  "sv0560": "info@globalgulfmed.com",
+  "sv0561": "contact@hages.com",
+  "sv0562": "info@fimoe-aquaristik.de",
+  "sv0563": "info@tropical-deutschland.de",
+  "sv0564": "info@kessler-aqua.de",
+  "sv0565": "info@rosenloecher.de",
+  "sv0566": "shop@importstation.de"
  },
  "blob_sizes": {
-  "domains.b64": 192657,
-  "pool.b64": 137455,
-  "mined.b64": 152689,
-  "discover.b64": 33
+  "domains.b64": 188890,
+  "pool.b64": 94194,
+  "mined.b64": 156456,
+  "discover.b64": 34
  },
  "alerted": {
-  "RUNWAY_LOW": "2026-12-14"
+  "RUNWAY_LOW": "2026-12-14",
+  "PLAN_SHORT": "2026-12-14"
  }
 }
