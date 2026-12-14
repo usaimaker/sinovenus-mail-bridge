@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T19:00:43.700769+08:00",
+ "last_run": "2026-12-15T03:12:56.017812+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 983,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "73412e26e66bf96c82bed7e48d0bf6b700bb4e8fe3ff133d6ab571e856480b90",
+ "sent_id_digest": "3f3503b1c8d1711d363e04a29293e3b0be9f276d54b6a6381b1a891b56214c3b",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -622,7 +622,11 @@
   "sv0563": "info@tropical-deutschland.de",
   "sv0564": "info@kessler-aqua.de",
   "sv0565": "info@rosenloecher.de",
-  "sv0566": "shop@importstation.de"
+  "sv0566": "shop@importstation.de",
+  "sv0568": "info@pawsparadise.co.uk",
+  "sv0569": "sales@plutospets.com",
+  "sv0570": "info@newmansfishfoods.com",
+  "sv0571": "sales@commoditymarketing.com"
  },
  "blob_sizes": {
   "domains.b64": 188890,
@@ -631,7 +635,6 @@
   "discover.b64": 34
  },
  "alerted": {
-  "RUNWAY_LOW": "2026-12-14",
-  "PLAN_SHORT": "2026-12-14"
+  "PLAN_SHORT": "2026-12-15"
  }
 }
