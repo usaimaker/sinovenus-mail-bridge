@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-15T20:18:07.049514+08:00",
+ "last_run": "2026-12-16T01:04:45.779747+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.162<0.34",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -14,10 +14,10 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 7
+   "count": 6
   }
  ],
- "sent_id_digest": "a1e8a01e185dc7232cbc908e4b680bdefdb3961006647cdf97de965c5081fe40",
+ "sent_id_digest": "7d18f531fe0090e74581f1c0e36b05852c53932af98fca351bf10fadf766143c",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -634,15 +634,20 @@
   "sv0581": "info@ankhpets.com",
   "sv0582": "sales@reptco.co.uk",
   "sv0583": "info@buzzardreptile.co.uk",
-  "sv0585": "info@tridentpawsnfins.com"
+  "sv0585": "info@tridentpawsnfins.com",
+  "sv0699": "export@avantispet.com",
+  "sv0586": "secretaria@sbti.com.br",
+  "sv0587": "info@reptilesupplyco.com",
+  "sv0588": "veterinary@hmark.com.pe",
+  "sv0589": "orders@fishandbird.com",
+  "sv0590": "orders@centralmassaquatics.net",
+  "sv0591": "oceanworld@cantv.net"
  },
  "blob_sizes": {
-  "domains.b64": 188890,
-  "pool.b64": 93768,
-  "mined.b64": 156456,
+  "domains.b64": 185291,
+  "pool.b64": 95305,
+  "mined.b64": 160055,
   "discover.b64": 34
  },
- "alerted": {
-  "PLAN_SHORT": "2026-12-15"
- }
+ "alerted": {}
 }
