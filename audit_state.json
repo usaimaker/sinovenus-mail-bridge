@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-15T12:09:18.109969+08:00",
+ "last_run": "2026-12-15T17:59:33.590756+08:00",
  "last_deep": true,
- "deep_reason": "random=0.110<0.34",
+ "deep_reason": "random=0.238<0.34",
  "entries": 983,
  "chunks": 3,
  "passes": 9,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "8c0033a2fa50548bd72e42120fecfed66c4f58e6cba9f2ffea278a9e7661b593",
+ "sent_id_digest": "35df66b309ec8462b08734cffc8fc7f50bc5ff25f34286319462991b134443cd",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -629,7 +629,15 @@
   "sv0571": "sales@commoditymarketing.com",
   "sv0572": "sales@cityzoo.vn",
   "sv0573": "enquiry@rivion.com.sg",
-  "sv0574": "info@passion-pet.com.hk"
+  "sv0574": "info@passion-pet.com.hk",
+  "sv0575": "info@ntvet.sa",
+  "sv0576": "info@arasps.com",
+  "sv0577": "mail@tropenparadies.org",
+  "sv0578": "info@bassleer.com",
+  "sv0579": "info@avicentric.com",
+  "sv0580": "zoobg@abv.bg",
+  "sv0581": "info@ankhpets.com",
+  "sv0582": "sales@reptco.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 188890,
