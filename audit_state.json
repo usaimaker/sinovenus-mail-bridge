@@ -1,10 +1,10 @@
 {
- "last_run": "2026-12-15T17:59:33.590756+08:00",
+ "last_run": "2026-12-15T20:13:09.085287+08:00",
  "last_deep": true,
- "deep_reason": "random=0.238<0.34",
- "entries": 983,
+ "deep_reason": "random=0.005<0.34",
+ "entries": 986,
  "chunks": 3,
- "passes": 9,
+ "passes": 10,
  "findings": [
   {
    "code": "DOMAIN_OWNERSHIP_INFO",
@@ -15,14 +15,9 @@
    "code": "GAP_UNDER_8",
    "level": "INFO",
    "count": 7
-  },
-  {
-   "code": "PLAN_SHORT",
-   "level": "RISK",
-   "count": 1
   }
  ],
- "sent_id_digest": "35df66b309ec8462b08734cffc8fc7f50bc5ff25f34286319462991b134443cd",
+ "sent_id_digest": "a1e8a01e185dc7232cbc908e4b680bdefdb3961006647cdf97de965c5081fe40",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -637,11 +632,13 @@
   "sv0579": "info@avicentric.com",
   "sv0580": "zoobg@abv.bg",
   "sv0581": "info@ankhpets.com",
-  "sv0582": "sales@reptco.co.uk"
+  "sv0582": "sales@reptco.co.uk",
+  "sv0583": "info@buzzardreptile.co.uk",
+  "sv0585": "info@tridentpawsnfins.com"
  },
  "blob_sizes": {
   "domains.b64": 188890,
-  "pool.b64": 94194,
+  "pool.b64": 93768,
   "mined.b64": 156456,
   "discover.b64": 34
  },
