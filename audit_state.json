@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-16T18:18:31.943098+08:00",
+ "last_run": "2026-12-16T22:24:19.207208+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=2 / recent_failure=True",
+ "deep_reason": "random=0.327<0.34",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -27,7 +27,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "697b59deef53ad7d0d6b5f1fc32fab0497a5c4d57d04f571f76f46441be62f20",
+ "sent_id_digest": "a02eac63994b394582adfbe26921007be6d1ddf4b3b6731dee93dfddf8e91a0a",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -664,7 +664,12 @@
   "sv0599": "m12345@otenet.gr",
   "sv0600": "info@rogzuk.com",
   "sv0601": "korallosakvarium@t-online.hu",
-  "sv0602": "info@petproductsupplier.co.uk"
+  "sv0602": "info@petproductsupplier.co.uk",
+  "sv0603": "ventas@comercialvya.cl",
+  "sv0604": "info@lasinrival.com.ar",
+  "sv0605": "lmondino@adinet.com.uy",
+  "sv0698": "sale@asiatropicalfish.com",
+  "sv0696": "info@aquavim.com"
  },
  "blob_sizes": {
   "domains.b64": 181379,
