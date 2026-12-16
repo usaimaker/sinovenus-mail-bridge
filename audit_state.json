@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-16T15:30:19.432797+08:00",
+ "last_run": "2026-12-16T18:18:31.943098+08:00",
  "last_deep": true,
- "deep_reason": "random=0.104<0.34",
+ "deep_reason": "escalated: quick findings=2 / recent_failure=True",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -14,7 +14,7 @@
   {
    "code": "GAP_UNDER_8",
    "level": "INFO",
-   "count": 6
+   "count": 4
   },
   {
    "code": "UNRESOLVED_HEALTH_ALERT",
@@ -27,7 +27,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "1efaf7a0240d38cf50332a0f088f5e2ac0b3b28641ac5b5e79e47862229f72c5",
+ "sent_id_digest": "697b59deef53ad7d0d6b5f1fc32fab0497a5c4d57d04f571f76f46441be62f20",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -659,13 +659,18 @@
   "sv0596": "contact@petmart.vn",
   "sv0597": "pcnexport@pcn.co.th",
   "sv0673": "krzysztof.mandecki@aquaforest.pl",
-  "sv0695": "info@aquaverloop.nl"
+  "sv0695": "info@aquaverloop.nl",
+  "sv0598": "info@aquariumgroothandel.nl",
+  "sv0599": "m12345@otenet.gr",
+  "sv0600": "info@rogzuk.com",
+  "sv0601": "korallosakvarium@t-online.hu",
+  "sv0602": "info@petproductsupplier.co.uk"
  },
  "blob_sizes": {
-  "domains.b64": 185291,
-  "pool.b64": 95305,
-  "mined.b64": 160055,
-  "discover.b64": 34
+  "domains.b64": 181379,
+  "pool.b64": 96314,
+  "mined.b64": 164040,
+  "discover.b64": 33
  },
  "alerted": {
   "WORKFLOW_RUN_FAILED": "2026-12-16",
