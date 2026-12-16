@@ -1,12 +1,28 @@
 {
- "last_run": "2026-12-16T11:18:43.499631+08:00",
- "last_deep": false,
- "deep_reason": "escalated: quick findings=0 / recent_failure=False",
+ "last_run": "2026-12-16T13:53:53.293972+08:00",
+ "last_deep": true,
+ "deep_reason": "escalated: quick findings=1 / recent_failure=True",
  "entries": 986,
  "chunks": 3,
- "passes": 9,
- "findings": [],
- "sent_id_digest": "94c7445eb5f58f76617f348a2fed67796a211b318fb82f0c39ed5aafd482225a",
+ "passes": 10,
+ "findings": [
+  {
+   "code": "DOMAIN_OWNERSHIP_INFO",
+   "level": "INFO",
+   "count": 1
+  },
+  {
+   "code": "GAP_UNDER_8",
+   "level": "INFO",
+   "count": 6
+  },
+  {
+   "code": "WORKFLOW_RUN_FAILED",
+   "level": "RISK",
+   "count": 1
+  }
+ ],
+ "sent_id_digest": "bf28e05b021039d3e5107f4a5039ae97b3b576897814f29f7b921a0333874cb3",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -632,7 +648,11 @@
   "sv0590": "orders@centralmassaquatics.net",
   "sv0591": "oceanworld@cantv.net",
   "sv0592": "sales@cadeaustralia.com.au",
-  "sv0593": "contact@dusan.vn"
+  "sv0593": "contact@dusan.vn",
+  "sv0594": "info@whitecranev88.com",
+  "sv0595": "info@fusiongroup.vn",
+  "sv0596": "contact@petmart.vn",
+  "sv0597": "pcnexport@pcn.co.th"
  },
  "blob_sizes": {
   "domains.b64": 185291,
@@ -640,5 +660,7 @@
   "mined.b64": 160055,
   "discover.b64": 34
  },
- "alerted": {}
+ "alerted": {
+  "WORKFLOW_RUN_FAILED": "2026-12-16"
+ }
 }
