@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-17T02:28:35.175168+08:00",
+ "last_run": "2026-12-17T02:31:58.330162+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=1 / recent_failure=True",
+ "deep_reason": "forced by dispatch input",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -15,6 +15,11 @@
    "code": "GAP_UNDER_8",
    "level": "INFO",
    "count": 4
+  },
+  {
+   "code": "UNRESOLVED_HEALTH_ALERT",
+   "level": "RISK",
+   "count": 1
   },
   {
    "code": "WORKFLOW_RUN_FAILED",
@@ -676,6 +681,7 @@
   "discover.b64": 33
  },
  "alerted": {
-  "WORKFLOW_RUN_FAILED": "2026-12-17"
+  "WORKFLOW_RUN_FAILED": "2026-12-17",
+  "UNRESOLVED_HEALTH_ALERT": "2026-12-17"
  }
 }
