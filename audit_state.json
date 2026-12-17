@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-17T06:50:31.433307+08:00",
+ "last_run": "2026-12-17T11:32:00.962535+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -20,14 +20,9 @@
    "code": "UNRESOLVED_HEALTH_ALERT",
    "level": "RISK",
    "count": 1
-  },
-  {
-   "code": "WORKFLOW_RUN_FAILED",
-   "level": "RISK",
-   "count": 1
   }
  ],
- "sent_id_digest": "56ce6bf6c750fdafe9b6544d94c229f67c44505c4812858af357129619277c76",
+ "sent_id_digest": "5014698ad9335002d6646ee841cd809dc79adf5bed6a9f682dad34462a7b38e6",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -672,12 +667,15 @@
   "sv0696": "info@aquavim.com",
   "sv0608": "info@aquariumspecialty.com",
   "sv0610": "coordinador.compras@ivanagro.com",
-  "sv0611": "support@cadeusa.com"
+  "sv0611": "support@cadeusa.com",
+  "sv0612": "sales@sharelink-pet.com",
+  "sv0613": "cskh@tiendongtien.com",
+  "sv0614": "admin@mitrasatwasehat.com"
  },
  "blob_sizes": {
-  "domains.b64": 181379,
-  "pool.b64": 96314,
-  "mined.b64": 164040,
+  "domains.b64": 177408,
+  "pool.b64": 97676,
+  "mined.b64": 168011,
   "discover.b64": 33
  },
  "alerted": {
