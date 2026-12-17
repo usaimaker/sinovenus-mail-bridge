@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-17T22:41:02.443622+08:00",
+ "last_run": "2026-12-18T01:55:35.213793+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "deep_reason": "random=0.075<0.34",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -15,14 +15,9 @@
    "code": "GAP_UNDER_8",
    "level": "INFO",
    "count": 2
-  },
-  {
-   "code": "UNRESOLVED_HEALTH_ALERT",
-   "level": "RISK",
-   "count": 1
   }
  ],
- "sent_id_digest": "0175ca274a8562279dfc1fc4dbd6db9f70e9ba3b2c3ebad300e69db47b8ce6ee",
+ "sent_id_digest": "d38d2473ebddedd99e9b55646f2c6f13cc09228a276724c56bb2ab57a21184ef",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -686,7 +681,8 @@
   "sv0697": "sales@arcatapet.com",
   "sv0628": "contato@salvac.com.br",
   "sv0629": "info@myaquaticsolutions.com",
-  "sv0630": "dianaospina@doctorpet.co"
+  "sv0630": "dianaospina@doctorpet.co",
+  "sv0631": "cbarreto@protonmail.ch"
  },
  "blob_sizes": {
   "domains.b64": 177408,
@@ -694,8 +690,5 @@
   "mined.b64": 168011,
   "discover.b64": 33
  },
- "alerted": {
-  "WORKFLOW_RUN_FAILED": "2026-12-17",
-  "UNRESOLVED_HEALTH_ALERT": "2026-12-17"
- }
+ "alerted": {}
 }
