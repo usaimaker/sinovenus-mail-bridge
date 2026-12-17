@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-17T17:49:50.868230+08:00",
+ "last_run": "2026-12-17T22:41:02.443622+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -22,7 +22,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "856394ef349fd2d44613acac0ebf39c220df49f17c6eb9dfc5c80524318ccff4",
+ "sent_id_digest": "0175ca274a8562279dfc1fc4dbd6db9f70e9ba3b2c3ebad300e69db47b8ce6ee",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -677,7 +677,16 @@
   "sv0618": "sales@aquafarminternational.com",
   "sv0620": "sales@aquafleur.com",
   "sv0621": "makpetland@cytanet.com.cy",
-  "sv0622": "info@colombo.nl"
+  "sv0622": "info@colombo.nl",
+  "sv0623": "info@aqua-line.eu",
+  "sv0624": "info@frozenfishfood.nl",
+  "sv0625": "andy@petremedies.co.uk",
+  "sv0626": "info@aquagroup.co.uk",
+  "sv0627": "info@trademarkaquatics.co.uk",
+  "sv0697": "sales@arcatapet.com",
+  "sv0628": "contato@salvac.com.br",
+  "sv0629": "info@myaquaticsolutions.com",
+  "sv0630": "dianaospina@doctorpet.co"
  },
  "blob_sizes": {
   "domains.b64": 177408,
