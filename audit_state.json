@@ -1,23 +1,12 @@
 {
- "last_run": "2026-12-18T04:02:59.571957+08:00",
- "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "last_run": "2026-12-18T10:44:59.066723+08:00",
+ "last_deep": false,
+ "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 986,
  "chunks": 3,
- "passes": 10,
- "findings": [
-  {
-   "code": "DOMAIN_OWNERSHIP_INFO",
-   "level": "INFO",
-   "count": 1
-  },
-  {
-   "code": "GAP_UNDER_8",
-   "level": "INFO",
-   "count": 2
-  }
- ],
- "sent_id_digest": "d38d2473ebddedd99e9b55646f2c6f13cc09228a276724c56bb2ab57a21184ef",
+ "passes": 9,
+ "findings": [],
+ "sent_id_digest": "963b7bf180fdb3af557dc76be5ce807cf52794fd96bc44f44742e7031bc227b5",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -682,13 +671,15 @@
   "sv0628": "contato@salvac.com.br",
   "sv0629": "info@myaquaticsolutions.com",
   "sv0630": "dianaospina@doctorpet.co",
-  "sv0631": "cbarreto@protonmail.ch"
+  "sv0631": "cbarreto@protonmail.ch",
+  "sv0679": "office@aquaprofessional.com.au",
+  "sv0632": "info@iqbalnbrothers.com"
  },
  "blob_sizes": {
-  "domains.b64": 177408,
-  "pool.b64": 97676,
-  "mined.b64": 168011,
-  "discover.b64": 33
+  "domains.b64": 173789,
+  "pool.b64": 98343,
+  "mined.b64": 171651,
+  "discover.b64": 34
  },
  "alerted": {}
 }
