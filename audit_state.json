@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-18T22:27:20.879088+08:00",
+ "last_run": "2026-12-19T01:41:22.583759+08:00",
  "last_deep": false,
  "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 986,
  "chunks": 3,
  "passes": 9,
  "findings": [],
- "sent_id_digest": "7ccf7bc87f39d63e7308f4018a9790fe698e49b81c3c6bbb1a0f436a15c3bbfa",
+ "sent_id_digest": "41169f52b4a43b4ffaa9c38dc689a699cce149616bf8f1ae4c085ef98c170914",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -686,7 +686,14 @@
   "sv0681": "contact@aquarium-fishltd.com",
   "sv0636": "info@tophatcrickets.com",
   "sv0637": "facturacion@jotagro.com",
-  "sv0638": "support@pioneerfeeders.com"
+  "sv0638": "support@pioneerfeeders.com",
+  "sv0639": "info@gotfeeders.com",
+  "sv0682": "info@aquarium-munster.com",
+  "sv0683": "shipping@aquariumcoop.com",
+  "sv0640": "ventas@hobbypet.com.mx",
+  "sv0700": "mercadotecnia@petpaw.mx",
+  "sv0701": "asistente@anfaca.org.mx",
+  "sv0702": "ventaenlinea@grancan.mx"
  },
  "blob_sizes": {
   "domains.b64": 173789,
