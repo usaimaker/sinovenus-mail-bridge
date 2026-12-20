@@ -1,17 +1,11 @@
 {
- "last_run": "2026-12-20T03:18:27.287207+08:00",
- "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "last_run": "2026-12-20T10:22:56.525803+08:00",
+ "last_deep": false,
+ "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 986,
  "chunks": 3,
- "passes": 10,
- "findings": [
-  {
-   "code": "DOMAIN_OWNERSHIP_INFO",
-   "level": "INFO",
-   "count": 1
-  }
- ],
+ "passes": 9,
+ "findings": [],
  "sent_id_digest": "41169f52b4a43b4ffaa9c38dc689a699cce149616bf8f1ae4c085ef98c170914",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
@@ -702,9 +696,9 @@
   "sv0702": "ventaenlinea@grancan.mx"
  },
  "blob_sizes": {
-  "domains.b64": 169489,
-  "pool.b64": 98754,
-  "mined.b64": 175966,
+  "domains.b64": 165375,
+  "pool.b64": 99827,
+  "mined.b64": 180080,
   "discover.b64": 34
  },
  "alerted": {}
