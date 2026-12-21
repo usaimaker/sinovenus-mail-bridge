@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21T03:33:49.998176+08:00",
+ "last_run": "2026-12-21T10:40:17.442438+08:00",
  "last_deep": false,
  "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 986,
@@ -696,9 +696,9 @@
   "sv0702": "ventaenlinea@grancan.mx"
  },
  "blob_sizes": {
-  "domains.b64": 165375,
-  "pool.b64": 99827,
-  "mined.b64": 180080,
+  "domains.b64": 161535,
+  "pool.b64": 101291,
+  "mined.b64": 183943,
   "discover.b64": 34
  },
  "alerted": {}
