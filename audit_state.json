@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-21T10:43:49.543466+08:00",
+ "last_run": "2026-12-21T18:34:35.096868+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "random=0.068<0.34",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -12,7 +12,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "41169f52b4a43b4ffaa9c38dc689a699cce149616bf8f1ae4c085ef98c170914",
+ "sent_id_digest": "3676bf557bd8b881bbb7a6e168f7259b5ced6cf1dde2e595a64bbe6e82e52c87",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -699,7 +699,16 @@
   "sv0640": "ventas@hobbypet.com.mx",
   "sv0700": "mercadotecnia@petpaw.mx",
   "sv0701": "asistente@anfaca.org.mx",
-  "sv0702": "ventaenlinea@grancan.mx"
+  "sv0702": "ventaenlinea@grancan.mx",
+  "sv0716": "kontakt@bonesfordogs.de",
+  "sv0721": "info@bugsforpets.nl",
+  "sv0705": "enquiries@banburypetfoods.co.uk",
+  "sv0707": "info@bedalepetshop.co.uk",
+  "sv0708": "jaclyn@bellaspetboutique.co.uk",
+  "sv0711": "info@bgpetstore.co.uk",
+  "sv0715": "shop@blackfishmarine.co.uk",
+  "sv0717": "info@broadwaypamperedpets.co.uk",
+  "sv0718": "support@brownsnaturalpetstore.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 161535,
