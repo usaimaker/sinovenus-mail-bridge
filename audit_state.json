@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-21T18:34:35.096868+08:00",
+ "last_run": "2026-12-22T01:20:31.359058+08:00",
  "last_deep": true,
- "deep_reason": "random=0.068<0.34",
+ "deep_reason": "random=0.028<0.34",
  "entries": 986,
  "chunks": 3,
  "passes": 10,
@@ -12,7 +12,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "3676bf557bd8b881bbb7a6e168f7259b5ced6cf1dde2e595a64bbe6e82e52c87",
+ "sent_id_digest": "4295c71819ed6d004c9a37ab6cc9b2f83d610db4a4703e8ebf82c1bb4cf20e68",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -708,7 +708,18 @@
   "sv0711": "info@bgpetstore.co.uk",
   "sv0715": "shop@blackfishmarine.co.uk",
   "sv0717": "info@broadwaypamperedpets.co.uk",
-  "sv0718": "support@brownsnaturalpetstore.co.uk"
+  "sv0718": "support@brownsnaturalpetstore.co.uk",
+  "sv0703": "sales@avenuefisheries.com",
+  "sv0704": "info@balireptiles.com",
+  "sv0706": "info@barklanepets.com",
+  "sv0709": "greg@bestinpets.net",
+  "sv0710": "supports@bettaaquatic.com",
+  "sv0712": "contact@birdagents.pk",
+  "sv0713": "info@birds4u.net",
+  "sv0714": "info@birdsplanet.pk",
+  "sv0719": "server@brotherspets.com",
+  "sv0720": "info@brunel-pets.com",
+  "sv0722": "sales@burscough-aquatics.com"
  },
  "blob_sizes": {
   "domains.b64": 161535,
