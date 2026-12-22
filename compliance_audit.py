@@ -91,8 +91,8 @@ BASELINE = {
         "MAX_FILL: '300'", "group: schedule-plan", "DRY_RUN:",
     ] + _chunks_needles(),
     ".github/workflows/replenish.yml": [
-        "cron: '10 19 * * *'", "EXTEND_RUNWAY: '1'", "MIN_RUNWAY_DAYS: '5'",
-        "MAX_FILL: '300'", "group: schedule-plan", "python -u quota_guard.py",
+        "cron: '10 19 * * *'", "EXTEND_RUNWAY: '1'", "MIN_RUNWAY_DAYS: '30'",
+        "MAX_FILL: '900'", "group: schedule-plan", "python -u quota_guard.py",
     ] + _chunks_needles(),
     ".github/workflows/miner.yml": [
         "cron: '30 17 * * *'", "needs: mine", "group: schedule-plan",
@@ -374,7 +374,7 @@ def quick_checks(a, entries, nchunks, ledger, ctx):
               f"{len(short)} future workdays below {DAILY_CAP}: {short[:5]}")
     else:
         a.ok("every future BJT workday at cap")
-    if len(workdays) < 10:
+    if len(workdays) < 22:
         a.add("RUNWAY_LOW", "RISK",
               f"only {len(workdays)} future workdays with sends (last={future[-1] if future else '-'})")
     else:
