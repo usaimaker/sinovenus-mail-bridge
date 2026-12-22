@@ -1,12 +1,18 @@
 {
- "last_run": "2026-12-22T12:12:22.637262+08:00",
- "last_deep": false,
- "deep_reason": "escalated: quick findings=0 / recent_failure=False",
+ "last_run": "2026-12-22T18:13:50.655618+08:00",
+ "last_deep": true,
+ "deep_reason": "random=0.186<0.34",
  "entries": 986,
  "chunks": 3,
- "passes": 9,
- "findings": [],
- "sent_id_digest": "91203c81834189f5e40b7c48fff92c118e52b32c5a5bc1050a79283351b45bd0",
+ "passes": 10,
+ "findings": [
+  {
+   "code": "DOMAIN_OWNERSHIP_INFO",
+   "level": "INFO",
+   "count": 1
+  }
+ ],
+ "sent_id_digest": "c12044646350f8b813a49944a5249a565bf13a44756a18f0034720a8866d0c48",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -714,7 +720,17 @@
   "sv0719": "server@brotherspets.com",
   "sv0720": "info@brunel-pets.com",
   "sv0722": "sales@burscough-aquatics.com",
-  "sv0736": "info@coburgaquarium.com.au"
+  "sv0736": "info@coburgaquarium.com.au",
+  "sv0738": "info@cosmospet.gr",
+  "sv0735": "e-shop@cobbyspet.cz",
+  "sv0737": "e-shop@cobbyspet.sk",
+  "sv0724": "info@byrkleyaquatics.co.uk",
+  "sv0728": "info@catdogstore.co.uk",
+  "sv0729": "supporter.services@cats.org.uk",
+  "sv0731": "hello@chinnorpets.co.uk",
+  "sv0733": "sales@clearwaypets.co.uk",
+  "sv0734": "leeandgeorge@coastalpets.co.uk",
+  "sv0741": "accounts@croftpetfoods.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 158017,
