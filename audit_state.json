@@ -1,22 +1,11 @@
 {
- "last_run": "2026-12-22T23:23:36.617692+08:00",
- "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "last_run": "2026-12-23T03:17:23.190256+08:00",
+ "last_deep": false,
+ "deep_reason": "escalated: quick findings=0 / recent_failure=False",
  "entries": 1266,
  "chunks": 4,
- "passes": 10,
- "findings": [
-  {
-   "code": "DOMAIN_OWNERSHIP_INFO",
-   "level": "INFO",
-   "count": 1
-  },
-  {
-   "code": "UNRESOLVED_HEALTH_ALERT",
-   "level": "RISK",
-   "count": 1
-  }
- ],
+ "passes": 9,
+ "findings": [],
  "sent_id_digest": "4016dd0e28ad751f7ad3e3ac2bfa930a61b6028ea591abdc391f52de230efd8f",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
@@ -752,7 +741,5 @@
   "mined.b64": 191140,
   "discover.b64": 31
  },
- "alerted": {
-  "UNRESOLVED_HEALTH_ALERT": "2026-12-22"
- }
+ "alerted": {}
 }
