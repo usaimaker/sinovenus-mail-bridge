@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T11:41:10.283118+08:00",
+ "last_run": "2026-12-23T18:01:26.935135+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1280,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "4016dd0e28ad751f7ad3e3ac2bfa930a61b6028ea591abdc391f52de230efd8f",
+ "sent_id_digest": "6b0bffd30a8cc3738d381faba0a76017ee85dbca75f47b663c5a8619694a83e5",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -744,7 +744,21 @@
   "sv0732": "info@ckfishworld.com",
   "sv0739": "hq@cprfeed.com",
   "sv0740": "aviolante@craquariums.com",
-  "sv0742": "enquiries@crystalclearpet.com"
+  "sv0742": "enquiries@crystalclearpet.com",
+  "sv0743": "%20breukelen@daisys-petstore.nl",
+  "sv0749": "marco@dierenshop-zuidland.nl",
+  "sv0750": "info@dierenspeciaalzaakkloosterman.nl",
+  "sv0756": "support@dogelements.de",
+  "sv0758": "info@dogsland.ch",
+  "sv0744": "info@davidssales.co.uk",
+  "sv0745": "sales@daviesturner.co.uk",
+  "sv0748": "info@didcotpet.co.uk",
+  "sv0752": "info@discountaquatics.co.uk",
+  "sv0753": "info@discountpetwarehouse.co.uk",
+  "sv0754": "sales@djlpetfoods.co.uk",
+  "sv0757": "sales@dogfooddave.co.uk",
+  "sv0761": "info@dohse-aquaristik.de",
+  "sv0762": "mail@drovevets.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 150588,
