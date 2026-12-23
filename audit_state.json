@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-23T18:01:26.935135+08:00",
+ "last_run": "2026-12-23T23:18:15.386386+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "deep_reason": "random=0.195<0.34",
  "entries": 1280,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "6b0bffd30a8cc3738d381faba0a76017ee85dbca75f47b663c5a8619694a83e5",
+ "sent_id_digest": "1dfbbad029b68071b0707fd83b91263fd012bd397e692fc4171fb164413c2de3",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -758,7 +758,13 @@
   "sv0754": "sales@djlpetfoods.co.uk",
   "sv0757": "sales@dogfooddave.co.uk",
   "sv0761": "info@dohse-aquaristik.de",
-  "sv0762": "mail@drovevets.co.uk"
+  "sv0762": "mail@drovevets.co.uk",
+  "sv0746": "comm@dhofarfisheries.com",
+  "sv0747": "atencionalcliente@didopet.com",
+  "sv0751": "info@direct-pets.com",
+  "sv0755": "info@dmavet.com",
+  "sv0759": "info@dogwalkstyle.com",
+  "sv0760": "contact@dohavets.com"
  },
  "blob_sizes": {
   "domains.b64": 150588,
