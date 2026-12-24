@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-24T11:42:41.954636+08:00",
+ "last_run": "2026-12-24T18:21:49.172030+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "deep_reason": "random=0.169<0.34",
  "entries": 1288,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "1dfbbad029b68071b0707fd83b91263fd012bd397e692fc4171fb164413c2de3",
+ "sent_id_digest": "ed58252eee5d30d647850770560417e17740f6dfdad554e76067fa21ad145d04",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -764,7 +764,16 @@
   "sv0751": "info@direct-pets.com",
   "sv0755": "info@dmavet.com",
   "sv0759": "info@dogwalkstyle.com",
-  "sv0760": "contact@dohavets.com"
+  "sv0760": "contact@dohavets.com",
+  "sv0776": "info@familypetcentre.co.za",
+  "sv0765": "info@ecreptiles.nl",
+  "sv0781": "info@fellnasen-tiernahrung.de",
+  "sv0763": "shop@e-marineaquatics.co.uk",
+  "sv0768": "info@evolutionreptiles.co.uk",
+  "sv0773": "sales@fairwaypetcare.co.uk",
+  "sv0774": "enquiries@falsgravepetstores.co.uk",
+  "sv0775": "sales@falvalleypets.co.uk",
+  "sv0777": "sales@farmandpetplace.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 146759,
