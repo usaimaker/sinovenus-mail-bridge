@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-24T18:21:49.172030+08:00",
+ "last_run": "2026-12-24T23:09:02.919259+08:00",
  "last_deep": true,
- "deep_reason": "random=0.169<0.34",
+ "deep_reason": "random=0.284<0.34",
  "entries": 1288,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "ed58252eee5d30d647850770560417e17740f6dfdad554e76067fa21ad145d04",
+ "sent_id_digest": "ac9666a2805ffcc42159fca8c4148bbcfae9bc49b8416c9ceb8188ef870daeac",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -773,7 +773,18 @@
   "sv0773": "sales@fairwaypetcare.co.uk",
   "sv0774": "enquiries@falsgravepetstores.co.uk",
   "sv0775": "sales@falvalleypets.co.uk",
-  "sv0777": "sales@farmandpetplace.co.uk"
+  "sv0777": "sales@farmandpetplace.co.uk",
+  "sv0764": "info@ecatranship.com",
+  "sv0766": "sales@etropicalfish.com",
+  "sv0767": "secretariat@europets.org",
+  "sv0769": "info@exoticfish.us",
+  "sv0770": "info@exoticbirdsforsales.com",
+  "sv0771": "info@exoticparrotpetstore.com",
+  "sv0772": "info@exoticpetsonline.com",
+  "sv0778": "guelph@farmtopaw.ca",
+  "sv0779": "bilalchapri@farooqfeeds.com",
+  "sv0780": "info@featheredparrotaviary.com",
+  "sv0782": "sales@fishcentre.com"
  },
  "blob_sizes": {
   "domains.b64": 146759,
