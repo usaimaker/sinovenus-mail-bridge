@@ -1,8 +1,8 @@
 {
- "last_run": "2026-12-24T05:02:05.968371+08:00",
+ "last_run": "2026-12-24T11:42:41.954636+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
- "entries": 1280,
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "entries": 1288,
  "chunks": 4,
  "passes": 9,
  "findings": [
@@ -767,9 +767,9 @@
   "sv0760": "contact@dohavets.com"
  },
  "blob_sizes": {
-  "domains.b64": 150588,
-  "pool.b64": 65192,
-  "mined.b64": 195044,
+  "domains.b64": 146759,
+  "pool.b64": 66029,
+  "mined.b64": 198893,
   "discover.b64": 33
  },
  "alerted": {
