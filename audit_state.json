@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-25T18:32:31.700077+08:00",
+ "last_run": "2026-12-25T23:16:50.133125+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1294,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "61da4d9f1890b1863ba3e37dd43e092b16774544cfaf3bd4949bc0400f715495",
+ "sent_id_digest": "76d6c1b58b2556dccbf7747368fa296cb2ac4e8bc44a1d34901689068849281a",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -797,7 +797,14 @@
   "sv0791": "hello@furfamilypets.co.uk",
   "sv0796": "info@futtermittelhandelsuess.de",
   "sv0797": "info@futterscheune-iserlohn.de",
-  "sv0798": "hello@gladwellspet.co.uk"
+  "sv0798": "hello@gladwellspet.co.uk",
+  "sv0786": "info@fishshopsnearme.com",
+  "sv0787": "jake@fishstores.org",
+  "sv0788": "hello@fishyhub.com",
+  "sv0795": "info@futtermax.net",
+  "sv0799": "info@globalaquatic.eu",
+  "sv0800": "hello@globalpetindex.com",
+  "sv0802": "info@goldenaquaria.lk"
  },
  "blob_sizes": {
   "domains.b64": 142750,
