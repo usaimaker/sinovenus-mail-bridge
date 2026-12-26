@@ -1,8 +1,8 @@
 {
- "last_run": "2026-12-26T04:51:14.226553+08:00",
+ "last_run": "2026-12-26T11:22:28.840900+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
- "entries": 1294,
+ "entries": 1304,
  "chunks": 4,
  "passes": 9,
  "findings": [
@@ -807,9 +807,9 @@
   "sv0802": "info@goldenaquaria.lk"
  },
  "blob_sizes": {
-  "domains.b64": 142750,
-  "pool.b64": 66718,
-  "mined.b64": 202902,
+  "domains.b64": 138673,
+  "pool.b64": 67270,
+  "mined.b64": 206979,
   "discover.b64": 34
  },
  "alerted": {
