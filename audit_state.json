@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-26T11:22:28.840900+08:00",
+ "last_run": "2026-12-26T11:26:52.407503+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "deep_reason": "forced by dispatch input",
  "entries": 1304,
  "chunks": 4,
  "passes": 9,
