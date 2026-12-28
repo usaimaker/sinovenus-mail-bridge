@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-28T19:28:55.167005+08:00",
+ "last_run": "2026-12-29T02:17:54.781173+08:00",
  "last_deep": true,
- "deep_reason": "random=0.127<0.34",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1321,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "bb405c25be6cb580e94e0e197f22bb51d870287720ebb35ef6ab006ea215a755",
+ "sent_id_digest": "6ebfab0b12643a4a35c3e680f912005f6b393a59e14090da84b70931ce8570cb",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -814,7 +814,17 @@
   "sv0814": "info@homeandgardenaquatics.co.uk",
   "sv0816": "info@houseofpetsandgroomers.co.uk",
   "sv0818": "sales@hunnyhill-aquatics.co.uk",
-  "sv0813": "hmsna@hmsnutricionanimal.com.ar"
+  "sv0813": "hmsna@hmsnutricionanimal.com.ar",
+  "sv0803": "info@goodshepherdkennel.com",
+  "sv0804": "info@gosfordpets.com",
+  "sv0805": "management@greshampetsupply.com",
+  "sv0807": "care@happet.net",
+  "sv0810": "info@heimtier-partner.com",
+  "sv0815": "hello@houndandhowl.com",
+  "sv0817": "distributor@hyggeraquarium.com",
+  "sv0819": "contact@imperial-pets.com",
+  "sv0821": "support@internetreptile.com",
+  "sv0822": "exhibitionteam@interzoo.com"
  },
  "blob_sizes": {
   "domains.b64": 130974,
@@ -823,6 +833,6 @@
   "discover.b64": 34
  },
  "alerted": {
-  "PLAN_SHORT": "2026-12-28"
+  "PLAN_SHORT": "2026-12-29"
  }
 }
