@@ -1,0 +1,20 @@
+name: _tmp_imap_sync
+on:
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync IMAP_PASS to OCI and run inbox watch
+        env:
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          OCI_SYNC_KEY: ${{ secrets.OCI_SYNC_KEY }}
+        run: |
+          set -e
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$OCI_SYNC_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H 129.153.73.120 >> ~/.ssh/known_hosts 2>/dev/null
+          python3 -c 'import imaplib,os; c=imaplib.IMAP4_SSL("imap.exmail.qq.com",993); c.login("jesse@sinovenusltd.com",os.environ["SMTP_PASS"]); print("CLOUD_IMAP_LOGIN_OK"); c.logout()'
+          printf '%s' "$SMTP_PASS" | ssh -i ~/.ssh/id_ed25519 -o StrictHostKeyChecking=no ubuntu@129.153.73.120 python3 /home/ubuntu/_apply_imap_pass.py
+          ssh -i ~/.ssh/id_ed25519 -o StrictHostKeyChecking=no ubuntu@129.153.73.120 python3 -u /home/ubuntu/_inbox_watch.py
