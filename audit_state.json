@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-29T12:59:05.998462+08:00",
+ "last_run": "2026-12-29T18:58:36.776860+08:00",
  "last_deep": true,
- "deep_reason": "random=0.136<0.34",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1325,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "6ebfab0b12643a4a35c3e680f912005f6b393a59e14090da84b70931ce8570cb",
+ "sent_id_digest": "77df8f17b1faf5ad07642986382dcc08100c38ccd80530b1a91ca6486d151f0e",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -824,7 +824,13 @@
   "sv0817": "distributor@hyggeraquarium.com",
   "sv0819": "contact@imperial-pets.com",
   "sv0821": "support@internetreptile.com",
-  "sv0822": "exhibitionteam@interzoo.com"
+  "sv0822": "exhibitionteam@interzoo.com",
+  "sv0834": "info@kaisertiere.de",
+  "sv0842": "info@landvogel.de",
+  "sv0823": "enquiries@ipswichvetcentre.co.uk",
+  "sv0826": "jason@jasonsaquatics.co.uk",
+  "sv0835": "info@kennedywildbirdfood.co.uk",
+  "sv0836": "info@kimispetemporium.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 127023,
