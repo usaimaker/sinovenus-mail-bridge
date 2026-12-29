@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-29T18:58:36.776860+08:00",
+ "last_run": "2026-12-30T00:04:14.221472+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1325,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "77df8f17b1faf5ad07642986382dcc08100c38ccd80530b1a91ca6486d151f0e",
+ "sent_id_digest": "b2600afe58f7a7bce00621edf169dd05f500dbfc4c9e9e350dcac83a62e42f32",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -830,7 +830,21 @@
   "sv0823": "enquiries@ipswichvetcentre.co.uk",
   "sv0826": "jason@jasonsaquatics.co.uk",
   "sv0835": "info@kennedywildbirdfood.co.uk",
-  "sv0836": "info@kimispetemporium.co.uk"
+  "sv0836": "info@kimispetemporium.co.uk",
+  "sv0831": "ventas@jpets.cl",
+  "sv0824": "info@iran-fish.com",
+  "sv0825": "info@ittifaqfeeds.com.pk",
+  "sv0827": "jesters@jesterspetsupply.com",
+  "sv0828": "info@jmaquaticsandpetcenter.com",
+  "sv0829": "sales@johnallanaquariums.com",
+  "sv0830": "sales@jaradahfish.com",
+  "sv0832": "hello@jrpetproducts.com",
+  "sv0833": "marketing@justpets.asia",
+  "sv0837": "support@kolathurfishmarket.com",
+  "sv0838": "komodoreptiles@komodoreptiles.com",
+  "sv0839": "sales@kppets.store",
+  "sv0840": "info@kosmofeed.com",
+  "sv0841": "info@krishibidfeed.com"
  },
  "blob_sizes": {
   "domains.b64": 127023,
@@ -839,6 +853,6 @@
   "discover.b64": 33
  },
  "alerted": {
-  "PLAN_SHORT": "2026-12-29"
+  "PLAN_SHORT": "2026-12-30"
  }
 }
