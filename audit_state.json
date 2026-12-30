@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-30T18:45:39.278110+08:00",
+ "last_run": "2026-12-30T23:37:59.312467+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=3 / recent_failure=True",
+ "deep_reason": "random=0.300<0.34",
  "entries": 1336,
  "chunks": 4,
  "passes": 9,
@@ -27,7 +27,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "6414b66fbcfd2c0703e887ff2026ecfcb594d01b06a1debd4a98d3811930c7ba",
+ "sent_id_digest": "671bdfa97f5ef53894595b8612c12a46a8c5c026c08a0751b0617fd0dfc16636",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -864,7 +864,17 @@
   "sv0850": "info@lynchfordaquatics.co.uk",
   "sv0851": "sales@mansfieldaquatics.co.uk",
   "sv0852": "sales@marineaquatics.co.uk",
-  "sv0861": "info@mercatura.nl"
+  "sv0861": "info@mercatura.nl",
+  "sv0843": "info@ldpetproducts.com",
+  "sv0845": "admin@lifewisepetfood.com",
+  "sv0846": "contact@lincsaquatics.com",
+  "sv0847": "sales@lonestarrareexoticfish.com",
+  "sv0848": "info@londonaquariums.com",
+  "sv0849": "info@luckyreptile.com",
+  "sv0853": "koi@marugenfishfarm.com",
+  "sv0854": "info@mascandistribuidorapet.com",
+  "sv0857": "info@meeturfish.com",
+  "sv0862": "ventas@misterpet.pe"
  },
  "blob_sizes": {
   "domains.b64": 123326,
