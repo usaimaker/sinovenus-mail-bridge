@@ -1,8 +1,8 @@
 {
- "last_run": "2026-12-30T06:00:30.463369+08:00",
+ "last_run": "2026-12-30T11:46:12.336042+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
- "entries": 1325,
+ "deep_reason": "random=0.159<0.34",
+ "entries": 1336,
  "chunks": 4,
  "passes": 9,
  "findings": [
@@ -12,7 +12,22 @@
    "count": 1
   },
   {
+   "code": "LEDGER_STALE",
+   "level": "RISK",
+   "count": 1
+  },
+  {
    "code": "PLAN_SHORT",
+   "level": "RISK",
+   "count": 1
+  },
+  {
+   "code": "UNRESOLVED_HEALTH_ALERT",
+   "level": "RISK",
+   "count": 1
+  },
+  {
+   "code": "WORKFLOW_RUN_FAILED",
    "level": "RISK",
    "count": 1
   }
@@ -848,12 +863,15 @@
   "sv0844": "info@libertypet.co.nz"
  },
  "blob_sizes": {
-  "domains.b64": 127023,
-  "pool.b64": 69104,
-  "mined.b64": 218644,
+  "domains.b64": 123326,
+  "pool.b64": 69392,
+  "mined.b64": 222341,
   "discover.b64": 33
  },
  "alerted": {
-  "PLAN_SHORT": "2026-12-30"
+  "PLAN_SHORT": "2026-12-30",
+  "LEDGER_STALE": "2026-12-30",
+  "UNRESOLVED_HEALTH_ALERT": "2026-12-30",
+  "WORKFLOW_RUN_FAILED": "2026-12-30"
  }
 }
