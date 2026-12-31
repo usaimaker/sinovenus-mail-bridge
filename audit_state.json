@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-31T11:55:26.330174+08:00",
+ "last_run": "2026-12-31T18:52:21.656958+08:00",
  "last_deep": true,
- "deep_reason": "random=0.085<0.34",
+ "deep_reason": "random=0.206<0.34",
  "entries": 1339,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "359beb70aee17113aa2f1832c0dccd3e34973e36c23b7c4e6d3d3112fb2cecab",
+ "sent_id_digest": "ddb14592d7d300308f6553d11b00975f766e63e1c368508a279fe8b0c149ea52",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -865,7 +865,16 @@
   "sv0854": "info@mascandistribuidorapet.com",
   "sv0857": "info@meeturfish.com",
   "sv0862": "ventas@misterpet.pe",
-  "sv0863": "info@monacoaquariums.com.au"
+  "sv0863": "info@monacoaquariums.com.au",
+  "sv0867": "info@muenchner-zoo-fachmarkt.de",
+  "sv0878": "info@noldens-futterkammer.de",
+  "sv0865": "hello@moorsidepets.co.uk",
+  "sv0866": "enquiries@moretonhallvets.co.uk",
+  "sv0872": "mail@mypetwarehouse.co.uk",
+  "sv0874": "laura@naturallypawsome.co.uk",
+  "sv0877": "stuart@naturesownpetshop.co.uk",
+  "sv0879": "info@notjustpets.co.uk",
+  "sv0880": "sales@octopus8aquatics.co.uk"
  },
  "blob_sizes": {
   "domains.b64": 119118,
