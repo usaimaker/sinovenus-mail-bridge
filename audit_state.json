@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T23:50:29.388133+08:00",
+ "last_run": "2027-01-01T03:48:13.883994+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1339,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "17edc085b6586c1eeb7fb02467fbd5ea65e57ef4aa2479447c9e4cadb91a7a64",
+ "sent_id_digest": "c33edd19d4db418a1efe875abfb5fe283b817ceab297bb1067fb505328180a88",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -884,7 +884,8 @@
   "sv0875": "info@naturallyforpets.com",
   "sv0876": "info@nafafeeds.com",
   "sv0881": "secretariat@ofish.org",
-  "sv0882": "contact@oldtownaquarium.com"
+  "sv0882": "contact@oldtownaquarium.com",
+  "sv0898": "contact@petcentral.co.nz"
  },
  "blob_sizes": {
   "domains.b64": 119118,
@@ -893,6 +894,6 @@
   "discover.b64": 34
  },
  "alerted": {
-  "PLAN_SHORT": "2026-12-31"
+  "PLAN_SHORT": "2027-01-01"
  }
 }
