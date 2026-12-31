@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-31T18:53:25.361117+08:00",
+ "last_run": "2026-12-31T23:50:29.388133+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1339,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "ddb14592d7d300308f6553d11b00975f766e63e1c368508a279fe8b0c149ea52",
+ "sent_id_digest": "17edc085b6586c1eeb7fb02467fbd5ea65e57ef4aa2479447c9e4cadb91a7a64",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -874,7 +874,17 @@
   "sv0874": "laura@naturallypawsome.co.uk",
   "sv0877": "stuart@naturesownpetshop.co.uk",
   "sv0879": "info@notjustpets.co.uk",
-  "sv0880": "sales@octopus8aquatics.co.uk"
+  "sv0880": "sales@octopus8aquatics.co.uk",
+  "sv0864": "sales@morethanfishaquariumandpets.com",
+  "sv0868": "info@muscatoasis.com",
+  "sv0869": "info@mxpet.ca",
+  "sv0870": "info@my-fish.org",
+  "sv0871": "info@mypets-wll.com",
+  "sv0873": "info@nattydogs.co.tz",
+  "sv0875": "info@naturallyforpets.com",
+  "sv0876": "info@nafafeeds.com",
+  "sv0881": "secretariat@ofish.org",
+  "sv0882": "contact@oldtownaquarium.com"
  },
  "blob_sizes": {
   "domains.b64": 119118,
