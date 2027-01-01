@@ -1,7 +1,7 @@
 {
- "last_run": "2027-01-01T12:00:35.145200+08:00",
+ "last_run": "2027-01-01T19:06:10.725511+08:00",
  "last_deep": true,
- "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "deep_reason": "random=0.206<0.34",
  "entries": 1340,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "2f083cfd7475ec18cc0bd0e57adadd0b466b016d51c7d484884b840ef4a9ec56",
+ "sent_id_digest": "ac5af4887b3bcb70ac5379642d00be5143437c090f1b77e2d598f5b91129850e",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -887,7 +887,13 @@
   "sv0882": "contact@oldtownaquarium.com",
   "sv0898": "contact@petcentral.co.nz",
   "sv0893": "info@perfectpets.com.au",
-  "sv0900": "sales@petface.com.au"
+  "sv0900": "sales@petface.com.au",
+  "sv0897": "admin@petbrands.co.za",
+  "sv0886": "info@ovator-futtergut.de",
+  "sv0887": "office@padogs.de",
+  "sv0891": "info@pelagic-aquatics.co.uk",
+  "sv0896": "sales@pet-shopper.co.uk",
+  "sv0902": "tallaght@petfooddepot.ie"
  },
  "blob_sizes": {
   "domains.b64": 115161,
