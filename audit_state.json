@@ -1,7 +1,7 @@
 {
- "last_run": "2027-01-01T19:06:10.725511+08:00",
+ "last_run": "2027-01-02T00:09:34.162907+08:00",
  "last_deep": true,
- "deep_reason": "random=0.206<0.34",
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
  "entries": 1340,
  "chunks": 4,
  "passes": 9,
@@ -17,7 +17,7 @@
    "count": 1
   }
  ],
- "sent_id_digest": "ac5af4887b3bcb70ac5379642d00be5143437c090f1b77e2d598f5b91129850e",
+ "sent_id_digest": "7c934b86f87fae161b0e0a684c29a3d9a84d8055f089f6427a6303e5cee1250e",
  "sent_id_map": {
   "sv0001": "sales@focustronic.com",
   "sv0002": "info@petoasisdubai.com",
@@ -893,7 +893,18 @@
   "sv0887": "office@padogs.de",
   "sv0891": "info@pelagic-aquatics.co.uk",
   "sv0896": "sales@pet-shopper.co.uk",
-  "sv0902": "tallaght@petfooddepot.ie"
+  "sv0902": "tallaght@petfooddepot.ie",
+  "sv0883": "server@omnia-pet.com",
+  "sv0884": "info@ornamentalfish.org",
+  "sv0885": "sales@orientalaquarium.com",
+  "sv0888": "info@parkviewpetcenter.com",
+  "sv0889": "info@parrotpetsstore.com",
+  "sv0890": "info@pawsnclawspets.com",
+  "sv0892": "info@perfectpetcompany.asia",
+  "sv0894": "info@pawsomerawsome.com",
+  "sv0895": "info@pet-interiors.com",
+  "sv0899": "hello@petcorpbacolod.com",
+  "sv0901": "service@petfairs.com"
  },
  "blob_sizes": {
   "domains.b64": 115161,
@@ -902,6 +913,6 @@
   "discover.b64": 34
  },
  "alerted": {
-  "PLAN_SHORT": "2027-01-01"
+  "PLAN_SHORT": "2027-01-02"
  }
 }
