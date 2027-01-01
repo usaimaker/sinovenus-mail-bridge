@@ -1,8 +1,8 @@
 {
- "last_run": "2027-01-01T05:34:50.874980+08:00",
+ "last_run": "2027-01-01T12:00:35.145200+08:00",
  "last_deep": true,
- "deep_reason": "forced by dispatch input",
- "entries": 1339,
+ "deep_reason": "escalated: quick findings=1 / recent_failure=False",
+ "entries": 1340,
  "chunks": 4,
  "passes": 9,
  "findings": [
@@ -890,9 +890,9 @@
   "sv0900": "sales@petface.com.au"
  },
  "blob_sizes": {
-  "domains.b64": 119118,
-  "pool.b64": 70224,
-  "mined.b64": 226549,
+  "domains.b64": 115161,
+  "pool.b64": 70755,
+  "mined.b64": 230537,
   "discover.b64": 34
  },
  "alerted": {
