@@ -1,8 +1,8 @@
 {
- "last_run": "2027-01-02T05:51:41.821858+08:00",
+ "last_run": "2027-01-02T11:41:01.518551+08:00",
  "last_deep": true,
  "deep_reason": "escalated: quick findings=1 / recent_failure=False",
- "entries": 1340,
+ "entries": 1347,
  "chunks": 4,
  "passes": 9,
  "findings": [
@@ -907,10 +907,10 @@
   "sv0901": "service@petfairs.com"
  },
  "blob_sizes": {
-  "domains.b64": 115161,
-  "pool.b64": 70755,
-  "mined.b64": 230537,
-  "discover.b64": 34
+  "domains.b64": 111250,
+  "pool.b64": 71484,
+  "mined.b64": 234448,
+  "discover.b64": 35
  },
  "alerted": {
   "PLAN_SHORT": "2027-01-02"
